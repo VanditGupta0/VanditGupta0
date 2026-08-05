@@ -20,7 +20,7 @@ CS undergrad @ Thapar Institute of Engineering and Technology (TIET) '28 | Full-
 ## Featured Projects
 
 - **FoodieHub** (`food_delivery_dbms`) — Solo full-stack food delivery platform: PostgreSQL/PL-pgSQL backend, Express.js API, React frontend.
-- **ACM TimeTable Generator** (`ACMTimeTable`) — Semester timetable automation tool built/maintained for ACM Thapar Student Chapter.
+- **ACM TimeTable Generator** (`ACMTimeTable`) — Semester timetable automation tool built/maintained for TIET Patiala.
 - **Laundrify** (`laundrify-smart-slots-app`) — Collaborative app for smart laundry slot booking; contributed UI work.
 - **AI-ML-projects** — Applied ML experiments and pipelines.
 - **ML_Git_Lab** — ML coursework and Git-based lab exercises.
