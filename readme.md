@@ -1,28 +1,49 @@
-# Hi, I'm Vandit Gupta 👋
+# Hi, I'm Vandit Gupta
 
-CS undergrad @ Thapar Institute of Engineering and Technology (TIET) '28 | Full-stack + ML | ACM Thapar Student Chapter
+**CSE undergrad at Thapar Institute of Engineering & Technology (TIET), class of 2028.**
 
-- 🔭 Building full-stack apps (React, Express.js, PostgreSQL/PL-pgSQL, Python)
-- 🛠️ Contributing to ACM Thapar's website & TimeTable Generator tool
-- 📈 Exploring algorithmic/agentic trading systems
-- 🌱 Currently deepening JavaScript (functions, async patterns) alongside Python/ML work
+I build across two areas: **computer vision / deep learning** and **full-stack web apps**.
 
-## Tech Stack
+- Web Developer Intern at **InternKhojo**: Next.js, React, SEO and structured data on the production site
+- Outreach lead for **ECLIPSE 6.0**, Thapar ACM's national hackathon (2,400+ registrations across 25+ colleges)
+- Contributing to Thapar ACM's website and TimeTable Generator tool
+- Currently: training segmentation models on post-disaster drone imagery
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Express](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vandit%20Gupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vandit-gupta-7537502a5/)
 
-## Featured Projects
-
-- **FoodieHub** (`food_delivery_dbms`) — Solo full-stack food delivery platform: PostgreSQL/PL-pgSQL backend, Express.js API, React frontend.
-- **ACM TimeTable Generator** (`ACMTimeTable`) — Semester timetable automation tool built/maintained for TIET Patiala.
-- **Laundrify** (`laundrify-smart-slots-app`) — Collaborative app for smart laundry slot booking; contributed UI work.
-- **AI-ML-projects** — Applied ML experiments and pipelines.
-- **ML_Git_Lab** — ML coursework and Git-based lab exercises.
-- **python_projects** — Python scripts, algorithms, and learning projects.
 ---
+
+## Featured projects
+
+### [RescueNet](https://github.com/VanditGupta0/RescueNet): post-disaster damage segmentation
+Pixel-level semantic segmentation of 4,494 high-resolution UAV images taken after Hurricane Michael, across 12 classes including four building-damage levels.
+
+SegFormer-B2 reaches **0.655 test mIoU / 82.6% pixel accuracy** on full-resolution images, after fixing rare-class over-prediction with re-tuned class weights and EMA.
+
+`PyTorch` `SegFormer` `Computer Vision` `Kaggle`
+
+### [Signalist](https://github.com/VanditGupta0/Stock-Market-tracker): AI-assisted stock market tracker
+Live charts, watchlists, email price alerts and a Gemini-powered paper trader. Team project for UCS503 Software Engineering.
+
+[Live demo](https://agentic-trading-six-puce.vercel.app/)
+
+`Next.js` `TypeScript` `Gemini API`
+
+### [FoodieHub](https://github.com/VanditGupta0/FoodieHub): database-driven food delivery platform
+React + Express app where the business rules live in PostgreSQL: 15 tables, 9 indexes and PL/pgSQL triggers that keep orders, drivers and totals in sync, plus an admin analytics dashboard.
+
+`PostgreSQL` `PL/pgSQL` `Express.js` `React`
+
+### [Laundrify](https://github.com/VanditGupta0/laundrify-smart-slots-app): smart laundry slot booking
+Collaborative app for booking laundry slots; contributed UI work.
+
+`TypeScript` `React`
+
+---
+
+## Tech stack
+
+- **Languages:** Python · C++ · Java · JavaScript · TypeScript · SQL
+- **ML / CV:** PyTorch · segmentation_models_pytorch · Albumentations · OpenCV
+- **Web:** React · Next.js · Node.js · Express.js · Framer Motion
+- **Data & tools:** PostgreSQL · Git · Kaggle · Excel
