@@ -27,7 +27,7 @@ Live charts, watchlists, email price alerts and a Gemini-powered paper trader. T
 
 [Live demo](https://agentic-trading-six-puce.vercel.app/)
 
-`Next.js` `TypeScript` `Gemini API`
+`Next.js` `TypeScript` `Gemini API` `Inggest` `MongoDB`
 
 ### [FoodieHub](https://github.com/VanditGupta0/FoodieHub): database-driven food delivery platform
 React + Express app where the business rules live in PostgreSQL: 15 tables, 9 indexes and PL/pgSQL triggers that keep orders, drivers and totals in sync, plus an admin analytics dashboard.
@@ -43,7 +43,7 @@ Collaborative app for booking laundry slots; contributed UI work.
 
 ## Tech stack
 
-- **Languages:** Python · C++ · Java · JavaScript · TypeScript · SQL
-- **ML / CV:** PyTorch · segmentation_models_pytorch · Albumentations · OpenCV
-- **Web:** React · Next.js · Node.js · Express.js · Framer Motion
-- **Data & tools:** PostgreSQL · Git · Kaggle · Excel
+- **Languages:** C++ · Python · Java · JavaScript · TypeScript · SQL
+- **ML / CV:** PyTorch · segmentation_models_pytorch · Albumentations 
+- **Web:** React · Next.js · NumPy · Pandas · Framer Motion
+- **Data & tools:** PostgreSQL · MongoDB · Git · GitHub · Vercel ·   Kaggle · Excel
